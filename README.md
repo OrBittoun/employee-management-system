@@ -1,16 +1,73 @@
-# React + Vite
+# Employee Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Employee Management System is a web application built with React and JavaScript, designed to simplify employee management through a modern and intuitive user interface.
 
-Currently, two official plugins are available:
+The application enables users to add and remove employees, update salaries, search and filter employee records, and view dynamic salary statistics.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The system features a component-based architecture, centralized state management, form validation, responsive design, and persistent data storage using LocalStorage.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- View and add employees
+- Delete employees
+- Edit employee salaries
+- Search employees by name
+- Filter employees by department
+- Calculate total employees, total salaries, and average salary
+- Form validation
+- Persistent data storage using LocalStorage
+- Responsive user interface
 
-## Expanding the ESLint configuration
+## Technologies
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- JavaScript 
+- HTML & CSS
+- Vite
+- LocalStorage
+
+
+## React Concepts
+
+This project demonstrates practical use of:
+
+- Functional components
+- Props and callback functions
+- useState and useEffect
+- Controlled forms
+- Conditional rendering
+- List rendering and keys
+- Immutable state updates
+- Lifting state up
+- Derived state
+- Event handling
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/OrBittoun/employee-management-system.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd employee-management-system
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in the terminal.
+
+
